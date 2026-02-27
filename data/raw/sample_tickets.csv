@@ -1,0 +1,56 @@
+ticket_id,subject,body,source
+T001,order not recievd,"heyy!! my ordr didnt arriv 😡 pls hlp ASAP!!! i orderd 3 days ago and stil nothing. the tracking says delivered but i dont have it!!",chat
+T002,cant login,"i cant login to my accnt since yesterday morning... i tried resetting passwrd but the email never comes. this is so frusterating. plz fix ASAP",email
+T003,wrong charge on invoice,"<b>Invoice</b> #1234 is WRONG!! i was chargd twice for the same item!! $49.99 was taken twice from my paypal account on January 5th. REFUND ME NOW",email
+T004,app crashing,"ur app keeps crashng everytime i try to open the dashbord. ive tried reinstalling 3 times already. using iphone 13 iOS 16. been happening since last Tuesday update",chat
+T005,need to upgrade plan,"hi i wud like 2 upgrd my plan from basic to premium. can u let me no the steps n the price differnce? thx",chat
+T006,account suspended,"MY ACCOUNT HAS BEEN SUSPENDED WITHOUT ANY REASON!! i have been a loyal customer for 3 YEARS and this is how u treat me?? fix this immediatly or i will leave",email
+T007,payment failed,"paymt keeps failing. ive tried 3 diff cards - visa mastercard and amex. all fail at checkout. error code ERR_PAYMENT_DECLINED. using chrome browser",chat
+T008,how to export data,"hello can u explain how 2 export my data from the platform? i need it in csv format for a report due by Friday March 15th. urgent pls",email
+T009,missing features in new update,"the new update removed the dark mode feature which i used daily. also the notification settings r gone. pls bring them bak ASAP. very annoyed",chat
+T010,refund request,"i want a refund for my subscription. i was charged $99 for annual plan but i only wanted monthly $9.99. this is a mistake on ur website. refund plz",email
+T011,slow performance,"<p>The platform has been <b>extremely slow</b> since this morning. Every page takes 30+ seconds to load. My team of 10 people cannot work. This is costing us money!</p>",email
+T012,2fa not working,"2FA is brkn!! i m not recieving the sms code on my phone +91-98765-43210. ive been locked out for 2 days now. this is an emergency",chat
+T013,data loss,"ALL MY DATA IS MISSING after the maintenance window last night!! years of reports gone!! this is unacceptable i need immediate escalation to your senior team",email
+T014,billing cycle confusion,"im confused abt my billing. my cycle renews on 15th but i was charged on 12th this month. is this a bug? aws charged me extra $24.50",email
+T015,feature request dark mode,"wud be gr8 if u cud add dark mode to the mobile app. my eyes hurt using it at nite. many users in ur forum r asking 4 dis 2",chat
+T016,team member access,"how do i add a new team membr to my org account? i have a new employee starting Monday Feb 3rd and she needs access to the analytics dashboard",email
+T017,api rate limit hit,"were hitting api rate limts constantly. our integration with salesforce sends 10000 requests per hour but ur limit is 5000. cn u increase our limit?",chat
+T018,ssl certificate error,"getting SSL_CERTIFICATE_INVALID error on our subdomain app.ourcompany.com since yesterday. our customers cant access our portal!! urgent",email
+T019,coupon code not working,"the coupon code SAVE20 is not working at checkout. it says invalid but i got it from ur newsletter email last week. plz fix or give me the discount manually",chat
+T020,account deletion request,"i want 2 delete my account permanently. please confirm what data will b deleted and how long it takes. i have gdpr rights to data deletion",email
+T021,integrations not syncing,"our slack integration stopped syncing notifications 3 days ago. no error messages just silence. we rely on this heavily for our ops team of 50 people",email
+T022,subscription renewal failed,"my subscriptn renewal failed and now my account is locked!! my card expired n i updated it but still showing failed. help!!",chat
+T023,mobile app bug,"<div>App crashes when I try to upload files larger than 10MB on Android. Samsung Galaxy S21, Android 13. Error: <code>OutOfMemoryException</code></div>",email
+T024,discount for students,"do u guys offer student discounts? im a student at IIT Delhi and i cannot afford the full price. is there a special academic pricing plan?",chat
+T025,wrong plan auto-renewed,"u renewed my premium plan automatically!! i had cancelled it last month but the $199 still got charged on Jan 31st via stripe. i want full refund",email
+T026,chat support hours,"wen is ur live chat support available? i need help setting up my account and the docs r not helpful enuf. im in IST timezone",chat
+T027,email notifications not working,"not receving any email notifs even tho i have them all enabled in settings. checked spam folder too. last email received was Dec 20th",email
+T028,white label option,"does ur platform offer white label options for agencies? we manage 50+ client accounts and need custom branding. plz send pricing info",email
+T029,data privacy concern,"i am concerned that my personal data including email and phone number is being shared with third parties without my consent. this violates gdpr!!",email
+T030,password reset loop,"stuck in a password reset loop!! every time i reset the password it asks me to reset again immediately after login. been going on since yesterday 9pm",chat
+T031,invoice not received,"i completed my payment of $299 on Feb 25th via credit card but havent received any invoice or receipt. i need it for my company expense report",email
+T032,wrong email on account,"my account shows the wrong email address. it shows old@gmail.com but it should be new@company.com. cant update it myself as the option is greyed out",email
+T033,bulk import failing,"bulk csv import keeps failing for files over 500 rows. error says timeout but our internet is fine. we need to import 50000 customer records urgently",chat
+T034,competitive pricing,"ur competitor XYZ Corp is offering the same features at half ur price. can u match their pricing or offer a loyalty discount for 2 year customers like me?",email
+T035,language support,"does ur software support hindi and regional indian languages for the UI? our rural customers cant use english interface",chat
+T036,custom domain setup,"need help setting up custom domain. ive pointed my cname to ur servers as per docs but getting 404 error on myapp.mybusiness.com. its been 48 hours",email
+T037,export to excel broken,"export to excel feature is broken!! when i download the file it opens as garbled symbols and numbers. tried on chrome and firefox both. same issue",chat
+T038,accidental duplicate account,"i think i created 2 accounts by mistake with same email somehow. one is active with my data and other is empty. plz merge or delete the empty one",email
+T039,onboarding help needed,"just signed up and completely lost!! the onboarding wizard skipped halfway through and i dont know what to do next. can someone guide me step by step?",chat
+T040,suspicious activity alert,"i received an alert that someone logged into my account from Russia at 3am. i did not do this!! my account may be hacked plz lock it immediately",email
+T041,report generation slow,"generating monthly reports is taking 45+ minutes now. it used to take 5 minutes before the last update. whole team is blocked. fix this plz",email
+T042,storage limit reached,"storage limit reached and i cant upload anything!! im on the pro plan which says 100gb but showing 100gb used when i only have 60gb of actual files",chat
+T043,downgrade plan request,"id like 2 downgrade from enterprise to professional plan. will i lose any data or features? when will the price change take effect?",email
+T044,webhook not triggering,"our webhooks stopped firing to our endpoint https://api.ourapp.com/webhook 2 days ago. we use these for real-time order processing. critical issue!!",email
+T045,ui translation error,"the french translation of ur app has errors. for example checkout button says entrer instead of valider. we are french company and this is embarrassing",email
+T046,gdpr data export,"request for full gdpr data export for user john.smith@example.com registered in 2021. required within 30 days per regulation. urgent legal request",email
+T047,payment receipt needed,"need payment receipts for all transactions from Jan 2025 to Dec 2025 for tax filing purposes. approx 12 monthly payments of $49 each",email
+T048,support ticket response time,"why does it take 5 days for a response to support tickets?!! i submitted a HIGH PRIORITY ticket on monday and its now saturday with no reply!!",chat
+T049,ios push notifications,"push notifications stopped working on ios after i updated to ios 17.2. android coworkers still get them fine. using iphone 14 pro",chat
+T050,enterprise trial request,"hello im the CTO of ABC Technologies Pvt Ltd and i wud like 2 request a 30-day enterprise trial for our team of 200 engineers. plz contact me",email
+T051,missing dashboard widget,"the revenue analytics widget disappeared from my dashboard after the update last night. i use it daily for reporting to management. please restore it",chat
+T052,subscription pause option,"is there an option to pause my subscription for 2 months? ill be traveling and wont need the service. i dont want to cancel and lose my data",email
+T053,third party integration,"can ur platform integrate with zoho crm and tally erp? we use both heavily in our workflow and switching is not an option for us",email
+T054,payment method change,"want 2 change my payment from credit card to bank transfer / NEFT. is that possible for indian customers? my credit card is expiring soon",chat
+T055,forgot username,"i forgot my username :( i remember my password but not my username. my registered email is customer@example.com can u help me recover it?",chat
